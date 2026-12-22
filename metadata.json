@@ -1,0 +1,8 @@
+{
+  "name": "Claude Minimal Chat",
+  "description": "A minimalist, responsive AI chat web application inspired by Claude's interface and articulate, thoughtful persona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
